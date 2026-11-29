@@ -19,7 +19,8 @@
 | Platform | File | Requirements |
 | :--- | :--- | :--- |
 | **Windows PC Host** | [`Synk-Windows-x64.exe`](https://github.com/MukundhArul/Synk-Releases/releases/latest/download/Synk-Windows-x64.exe) | Windows 10 / 11 (x64) + [ViGEmBus Driver](https://github.com/nefarius/ViGEmBus/releases/latest) |
-| **Android Client** | [`Synk-Android-beta.apk`](https://github.com/MukundhArul/Synk-Releases/releases/latest/download/Synk-Android-beta.apk) | Android 8.0+ (API 26+) |
+| **Android Client (64-bit, 8 MB)** | [`Synk-Android-beta.apk`](https://github.com/MukundhArul/Synk-Releases/releases/latest/download/Synk-Android-beta.apk) | Android 8.0+ (most modern phones) |
+| **Android Client (Universal, 23 MB)** | [`Synk-Android-universal-beta.apk`](https://github.com/MukundhArul/Synk-Releases/releases/latest/download/Synk-Android-universal-beta.apk) | Older 32-bit Android devices |
 
 > **Open Beta Note:** All features are unlocked with zero ads and zero session timers during the Open Beta so you can play freely and share feedback!
 
