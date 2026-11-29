@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Synk — Minimal PC Gamepad (Beta)</title>
+  <style>
+    :root {
+      --bg: #0e1015;
+      --card: #161922;
+      --elevated: #1f2430;
+      --border: #282e3d;
+      --text: #f3f5f8;
+      --muted: #939cae;
+      --accent: #38bdf8;
+      --green: #4ade80;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 40px 22px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 42px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      margin-left: 20px;
+    }
+    nav a:hover { color: var(--text); }
+    .hero {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(74, 222, 128, 0.14);
+      color: var(--green);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 640px;
+      margin: 0 auto 28px;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+    }
+    .btn-android {
+      background: var(--green);
+      color: var(--bg);
+    }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .showcase {
+      margin: 34px 0;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+    .showcase img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .steps {
+      margin-top: 36px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .steps h2 {
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+    .step {
+      margin-bottom: 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .step strong { color: var(--text); }
+    .note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: var(--elevated);
+      border-radius: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <svg width="30" height="30" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+          <rect width="108" height="108" rx="24" fill="#161922" stroke="#282e3d" stroke-width="3"/>
+          <path d="M32,40 L76,40 C83,40 88,46 88,54 C88,62 83,68 76,68 L32,68 C25,68 20,62 20,54 C20,46 25,40 32,40 Z" fill="#171D29" stroke="#38BDF8" stroke-width="4.5"/>
+          <circle cx="37" cy="54" r="6" fill="#0E1015" stroke="#38BDF8" stroke-width="3"/>
+          <circle cx="71" cy="48" r="2.6" fill="#F3F5F8"/>
+          <circle cx="77" cy="54" r="2.6" fill="#38BDF8"/>
+          <circle cx="65" cy="54" r="2.6" fill="#F3F5F8"/>
+          <circle cx="71" cy="60" r="2.6" fill="#F3F5F8"/>
+        </svg>
+        <span>Synk</span>
+      </div>
+      <nav>
+        <a href="#setup">Setup</a>
+        <a href="https://github.com/MukundhArul/Synk-Releases/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">Free Open Beta • Zero Ads • All Features Unlocked</div>
+      <h1>Your phone, turned into a low-latency PC gamepad.</h1>
+      <p class="subtitle">
+        Minimalistic virtual controller for PC games and Switch PC recompilations.
+        Scan a QR code over Wi-Fi or plug in via USB cable — no timers during Beta.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/MukundhArul/Synk-Releases/releases/latest/download/Synk-Windows-x64.exe">
+          Download Windows Host (.exe)
+        </a>
+        <a class="btn btn-android" href="https://github.com/MukundhArul/Synk-Releases/releases/latest/download/Synk-Android-beta.apk">
+          Download Android Beta (.apk)
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/nefarius/ViGEmBus/releases/latest" target="_blank" rel="noopener">
+          ViGEmBus Driver
+        </a>
+      </div>
+    </section>
+
+    <div class="showcase">
+      <img src="assets/gamepad-preview.jpg" alt="Synk Landscape Virtual Gamepad" />
+    </div>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Native XInput Hardware</h3>
+        <p>Emulates a real Xbox 360 controller via ViGEmBus so games detect analog sticks, triggers, and rumble automatically.</p>
+      </div>
+      <div class="card">
+        <h3>Wi-Fi &amp; True USB Mode</h3>
+        <p>Pair in one second via QR code on Wi-Fi, or play over a USB cable with zero Wi-Fi required.</p>
+      </div>
+      <div class="card">
+        <h3>Built for 3D Games</h3>
+        <p>Includes Switch/Xbox button toggle, right-half touch camera drag, gyro assist, slide-across buttons, and a drag-and-drop layout editor.</p>
+      </div>
+    </section>
+
+    <section id="setup" class="steps">
+      <h2>Quick 3-Step Beta Setup</h2>
+      <div class="step"><strong>1. Install Android Beta (.apk):</strong> Download <code>Synk-Android-beta.apk</code> on your phone and allow installation from your browser if prompted.</div>
+      <div class="step"><strong>2. Run Synk on Windows:</strong> Download and open <code>Synk-Windows-x64.exe</code>. If ViGEmBus isn't installed yet, click <em>Download ViGEmBus</em> inside Synk, then click <em>Allow Firewall</em>.</div>
+      <div class="step"><strong>3. Scan &amp; Play:</strong> Open Synk on Android, tap <em>Scan PC QR Code</em> (or connect over USB), and start playing.</div>
+      <div class="note">
+        <strong>Windows SmartScreen Note:</strong> Because Synk is in free beta without a paid code-signing certificate yet, Windows may show <em>"Windows protected your PC"</em> — click <strong>More info → Run anyway</strong>.
+      </div>
+    </section>
+
+    <footer>
+      <span>Synk PC Gamepad • Free Beta v1.0.0</span>
+      <span><a href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>
