@@ -47,7 +47,7 @@
 
 ## Why Synk?
 
-- **Real Hardware Emulation (`ViGEmBus`):** Emulates an Xbox 360 (XInput) controller at the driver level—games see a real controller with analog sticks, triggers, and rumble feedback (even in elevated Admin games).
+- **Up to 8-Player Local Co-op (`ViGEmBus`):** Connect up to 8 phones at the same time (`P1–P8`) with real driver-level Xbox 360 virtual controllers, analog sticks, triggers, and independent rumble feedback—even in elevated Admin games (XInput for P1–P4; DirectInput/HID/SDL2 up to P8).
 - **Designed for 3D Platformers (e.g., *Super Mario Odyssey*):**
   - **Right-Half Camera Drag:** Swipe any empty space on the right half of your screen to turn the camera smoothly without hunting for the Right Stick.
   - **Slide-Across Face Buttons:** Roll your thumb directly from `Y → B` in one fluid motion without lifting off the glass.
