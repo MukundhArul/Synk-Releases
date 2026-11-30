@@ -47,7 +47,7 @@
 
 ## Why Synk?
 
-- **Up to 8-Player Local Co-op (`ViGEmBus`):** Connect up to 8 phones at the same time (`P1–P8`) with real driver-level Xbox 360 virtual controllers, live latency badges (`ms` / `USB`), custom synced player names, analog sticks, triggers, and independent rumble feedback—even in elevated Admin games (XInput for P1–P4; DirectInput/HID/SDL2 up to P8).
+- **Up to 8-Player Co-op (`Xbox 360` & `DualShock 4`):** Switch 1-click between **Xbox 360** and **DualShock 4 + 6-Axis Motion** (streaming real gyro & accelerometer data to Ryujinx, Cemu, Dolphin & Steam Input), with live latency badges (`ms` / `USB`), synced player names, and rumble feedback (`P1–P8`).
 - **Designed for 3D Platformers (e.g., *Super Mario Odyssey*):**
   - **Right-Half Camera Drag:** Swipe any empty space on the right half of your screen to turn the camera smoothly without hunting for the Right Stick.
   - **Slide-Across Face Buttons:** Roll your thumb directly from `Y → B` in one fluid motion without lifting off the glass.
