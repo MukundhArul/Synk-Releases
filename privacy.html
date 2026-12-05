@@ -32,24 +32,28 @@
 <body>
   <main>
     <h1>Privacy Policy for Synk</h1>
-    <div class="meta">Effective Date: November 29, 2026 &bull; <a href="index.html">Back to Synk</a></div>
+    <div class="meta">Effective Date: December 5, 2026 &bull; <a href="index.html">Back to Synk</a></div>
 
-    <p>Synk ("the App") is a local-network virtual gamepad client for Android that pairs with the Synk PC Companion application on your Windows computer.</p>
+    <p>Synk ("the App") is a local-network virtual gamepad client for Android and companion host for Windows that communicate exclusively over your local Wi-Fi network or USB cable.</p>
 
     <h2>1. Data Collection</h2>
-    <p>Synk does not collect, store, transmit, or sell any personal data, usage analytics, crash telemetry, or controller input logs to external servers. All pairing PINs and controller inputs remain strictly on your local Wi-Fi network or local USB connection.</p>
+    <p>Synk does not collect, store, transmit, or sell any personal data, usage analytics, crash telemetry, or controller input logs to external servers. All pairing PINs, device nicknames, and controller inputs remain strictly on your local Wi-Fi network or local USB connection.</p>
 
     <h2>2. Permissions Used</h2>
     <ul>
       <li><strong>Camera:</strong> Used solely on-device via Google ML Kit to scan the pairing QR code displayed by your PC. No images or video frames are stored or transmitted.</li>
       <li><strong>Local Network &amp; Wi-Fi:</strong> Used exclusively to discover and communicate with your Synk PC Companion over your local network or USB bridge.</li>
+      <li><strong>Foreground Service &amp; Notifications:</strong> Used only while actively paired to keep your controller connection stable during brief app switches and provide a quick 1-tap Disconnect control.</li>
       <li><strong>Vibration &amp; Wake Lock:</strong> Used for controller rumble/haptic feedback and keeping the screen awake during gameplay.</li>
     </ul>
 
     <h2>3. Local Storage</h2>
-    <p>Controller preferences (button layout profiles, opacity, deadzone, gyro sensitivity, and your most recently paired PC address) are stored locally on your device via Android SharedPreferences.</p>
+    <p>Controller preferences (button layout profiles, opacity, deadzone, gyro sensitivity, optional custom player name, a locally generated anonymous device identifier, and your most recently paired PC address) are stored strictly on your device via Android SharedPreferences, and saved aliases/PINs on Windows stay locally in AppData.</p>
 
-    <h2>4. Contact</h2>
+    <h2>4. Third-Party Services</h2>
+    <p>Synk contains no advertising SDKs, analytics trackers, or third-party data collection.</p>
+
+    <h2>5. Contact</h2>
     <p>Questions about this Privacy Policy can be sent to <a href="mailto:mukundharul@gmail.com">mukundharul@gmail.com</a>.</p>
   </main>
 </body>
